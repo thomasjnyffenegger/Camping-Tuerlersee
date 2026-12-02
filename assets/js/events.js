@@ -10,6 +10,14 @@
  */
 window.EVENTS = [
   {
+    titel: "Freies Ping-Pong-Turnier am Türlersee",
+    start: "2027-08-21T10:00",
+    ort: "An der Steinplatte in der Badi Türlersee",
+    kurz: "Einschreiben vor Ort ab 10:00 Uhr, Start um 11:00 Uhr.\nAngeborenes Talent? Absolutes Glück? Egal - Hauptsache du spielst mit!",
+    text: "Bei jedem Wetter, keine Voranmeldung nötig. Es hat nur einen Tisch - bringt also etwas Geduld und gute Laune mit!\n\nKategorien:\nDie Ambitionierten - für alle, die den Spin im Blut haben.\nRundlauf-Champions - für die wahren Legenden des Badi-Ping-Pongs.\n\nZu gewinnen gibt es den Titel «Türlersee Ping-Pong Champion»!",
+    bilder: ["event-pingpong-2027.jpg"]
+  },
+  {
     titel: "6. Jassturnier Türlersee",
     start: "2027-06-18T18:00",
     ort: "Campingplatz Restaurant Türlersee",
